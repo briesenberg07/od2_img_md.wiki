@@ -14,4 +14,4 @@ If this is your first time running od2_img_md, follow these steps.
 3. Pull the relevant model with ollama
    - In `generate_captions.py` you can select the model you want to use by uncommenting it at the top of the file. Whichever you uncomment is the model you'll use
    - Run `ollama pull [model name]`, copying the model name from the MODEL variable with no quotes
-4. Ensure the Ollama app is running when you run `generate_captions.py`
+4. Ensure the Ollama app is running when you run `generate_captions.py`. On Mac and Windows running just means it's open in the background -- you don't have to click anything in the app. On Linux or if you have Ollama through terminal rather than as an app this may require using the serve command.
