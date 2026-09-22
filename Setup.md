@@ -8,7 +8,7 @@ If this is your first time running od2_img_md, follow these steps.
 3. Run `pip install -r requirements.txt` (Required)
    - If this isn't working, you may want to run `python -m pip install -r requirements.txt` instead to make sure the packages install in the venv
 
-## Setup to Generate Alt Text With AI
+## Setup to Generate Alt Text With AI (Optional)
 1. Follow steps 1-3 above
 2. Install [Ollama](https://ollama.com/)
 3. Pull the relevant model with ollama
@@ -16,7 +16,7 @@ If this is your first time running od2_img_md, follow these steps.
    - Run `ollama pull [model name]`, copying the model name from the MODEL variable with no quotes
 4. Ensure the Ollama app is running when you run `generate_captions.py`. On Mac and Windows running just means it's open in the background -- you don't have to click anything in the app. On Linux or if you have Ollama through terminal rather than as an app this may require using the serve command.
 
-## Setting Up the API
+## Setting Up the API (Optional)
 If you want to use the Ollama API to run a model on the cloud, you'll have to do extra setup. After finishing the above steps:
 1. Make an [Ollama](https://ollama.com) account if you don't have one.
 2. Create an [API Key](https://ollama.com/settings/keys) and copy it.
