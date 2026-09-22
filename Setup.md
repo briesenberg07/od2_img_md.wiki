@@ -17,7 +17,7 @@ If this is your first time running od2_img_md, follow these steps.
 4. Ensure the Ollama app is running when you run `generate_captions.py`. On Mac and Windows running just means it's open in the background -- you don't have to click anything in the app. On Linux or if you have Ollama through terminal rather than as an app this may require using the serve command.
 
 ## Setting Up the API (Optional)
-If you want to use the Ollama API to run a model on the cloud, you'll have to do extra setup. After finishing the above steps:
+If you want to use the Ollama API to run a model on the cloud, you'll have to do extra setup. After finishing the above steps (including the optional ones, which you need for this part):
 1. Make an [Ollama](https://ollama.com) account if you don't have one.
 2. Create an [API Key](https://ollama.com/settings/keys) and copy it.
 3. Copy `env-example` in the repo files and rename it to `.env`.
